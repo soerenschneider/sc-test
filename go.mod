@@ -29,7 +29,7 @@ require (
 	github.com/spf13/viper v1.21.0
 	github.com/yeqown/go-qrcode/v2 v2.3.0
 	github.com/yeqown/go-qrcode/writer/terminal v1.1.3
-	github.com/zalando/go-keyring v0.2.8
+	github.com/zalando/go-keyring v0.2.9
 	go.uber.org/multierr v1.11.0
 	golang.design/x/clipboard v0.9.0
 	golang.org/x/crypto v0.55.0
